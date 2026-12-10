@@ -1,4 +1,4 @@
-# MyStore Athletics
+# Accel Athletics
 
 A React storefront built with Vite. It includes product categories, a slideshow, product detail dialogs, and a shopping cart.
 

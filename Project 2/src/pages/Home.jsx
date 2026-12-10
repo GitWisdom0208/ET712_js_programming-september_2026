@@ -2,14 +2,13 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { accessories, shirts, shoes } from '../data/products.js'
 
-const imagePath = (image) => `${import.meta.env.BASE_URL}images/${image}.svg`
+const imagePath = (image) => `${import.meta.env.BASE_URL}images/${image}.jpg`
 
 const slides = [
-  { image: imagePath('tee'), name: 'Core Cotton Crew', category: 'Shirts' },
-  { image: imagePath('sneaker'), name: 'Velocity Trainer', category: 'Shoes' },
-  { image: imagePath('bag'), name: 'Training Duffle', category: 'Accessories' },
-  { image: imagePath('polo'), name: 'Clubhouse Polo', category: 'Shirts' },
-  { image: imagePath('watch'), name: 'Field Watch', category: 'Accessories' },
+  { image: imagePath('tee-training'), name: 'Pro Training Tee', category: 'Shirts', brand: 'Nike' },
+  { image: imagePath('sneaker'), name: 'Air Zoom Running Shoe', category: 'Shoes', brand: 'Nike' },
+  { image: imagePath('bag-athletic'), name: 'Brasilía Training Duffel', category: 'Accessories', brand: 'Nike' },
+  { image: imagePath('watch-athletic'), name: 'GPS Fitness Watch', category: 'Accessories', brand: 'Garmin' },
 ]
 
 const featuredProducts = [
@@ -27,10 +26,10 @@ export default function Home() {
     <div className="home-page">
       <section className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">MyStore Athletics <span>/</span> New season</p>
+          <p className="eyebrow">Accel Athletics <span>/</span> New season</p>
           <h1>Performance gear.<br /><em>Everyday comfort.</em></h1>
           <p className="hero-description">
-            Well-made essentials for training, travel, and everything in between.
+            Training apparel, running footwear, and performance gear engineered for every workout.
           </p>
           <div className="hero-actions">
             <Link className="primary-button" to="/shirts">Shop the collection</Link>
@@ -72,11 +71,11 @@ export default function Home() {
             </button>
           </div>
         </div>
-        <span className="hero-index" aria-hidden="true">M / 24</span>
+        <span className="hero-index" aria-hidden="true">A / 26</span>
       </section>
 
       <section className="benefit-strip" aria-label="Store benefits">
-        <div><span className="benefit-icon">✳</span><p><strong>Made for everyday</strong><span>Versatile essentials, considered details.</span></p></div>
+        <div><span className="benefit-icon">✳</span><p><strong>Built for training</strong><span>Performance-tested gear for every level.</span></p></div>
         <div><span className="benefit-icon">↗</span><p><strong>Free shipping over $75</strong><span>Good gear, delivered to your door.</span></p></div>
         <div><span className="benefit-icon">↺</span><p><strong>30-day returns</strong><span>Find the right fit, stress-free.</span></p></div>
       </section>
@@ -87,11 +86,11 @@ export default function Home() {
             <p className="eyebrow">Find your fit</p>
             <h2>Shop the collection</h2>
           </div>
-          <p>Everyday performance, from head to toe.</p>
+          <p>Training essentials, from warm-ups to recovery.</p>
         </div>
         <div className="category-grid">
           <Link className="category-card" to="/shirts">
-            <img src={imagePath('polo')} alt="" />
+            <img src={imagePath('tee-training')} alt="Athletic training shirts" />
             <span className="category-number">01 / APPAREL</span>
             <span className="category-title">Shirts <b aria-hidden="true">↗</b></span>
           </Link>
@@ -101,7 +100,7 @@ export default function Home() {
             <span className="category-title">Shoes <b aria-hidden="true">↗</b></span>
           </Link>
           <Link className="category-card" to="/accessories">
-            <img src={imagePath('bag')} alt="" />
+            <img src={imagePath('bag-athletic')} alt="Athletic training accessories" />
             <span className="category-number">03 / EXTRAS</span>
             <span className="category-title">Accessories <b aria-hidden="true">↗</b></span>
           </Link>
@@ -120,7 +119,7 @@ export default function Home() {
             <article className="featured-card" key={product.id}>
               <Link className="featured-image" to={route}>
                 <img src={product.image} alt={product.title} />
-                <span>MY STORE SELECT</span>
+                <span>ACCEL SELECT</span>
               </Link>
               <p className="product-brand">{product.brand} <span>/ {category}</span></p>
               <h3>{product.title}</h3>

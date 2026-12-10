@@ -13,11 +13,11 @@ export default function Navbar({ cartCount }) {
         <span>Easy 30-day returns</span>
       </div>
       <div className="masthead">
-        <Link to="/" className="brand" onClick={closeMenu} aria-label="MyStore Athletics home">
-          <span className="brand-mark" aria-hidden="true">M</span>
-          <span className="brand-name">MyStore<span>ATHLETICS</span></span>
+        <Link to="/" className="brand" onClick={closeMenu} aria-label="Accel Athletics home">
+          <span className="brand-mark" aria-hidden="true">A</span>
+          <span className="brand-name">ACCEL<span>ATHLETICS</span></span>
         </Link>
-        <p className="masthead-note">Made for movement. Ready for every day.</p>
+        <p className="masthead-note">Built for motion. Designed for every day.</p>
         <Link to="/cart" className="header-cart" onClick={closeMenu}>
           <span className="cart-icon" aria-hidden="true">▱</span>
           <span>Bag</span>
@@ -43,7 +43,7 @@ export default function Navbar({ cartCount }) {
           <li><Link to="/accessories" onClick={closeMenu}>Accessories</Link></li>
           <li className="mobile-cart-link"><Link to="/cart" onClick={closeMenu}>Bag ({cartCount})</Link></li>
         </ul>
-        <span className="nav-caption">Performance essentials</span>
+        <span className="nav-caption">Curated performance gear</span>
       </nav>
     </header>
   )

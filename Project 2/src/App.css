@@ -1,9 +1,9 @@
 :root {
   --navy: #10283a;
   --navy-soft: #1d3c51;
-  --blue: #287db1;
-  --orange: #e66c43;
-  --paper: #f3f5f4;
+  --blue: #26769f;
+  --orange: #d94d35;
+  --paper: #f2f4f3;
   --line: #dce2e3;
   --ink: #17252d;
   --muted: #65727a;
@@ -208,6 +208,19 @@ h2 { margin: 0; font-size: clamp(2rem, 3vw, 2.6rem); line-height: 1; text-transf
 .site-footer p { margin: 0; }
 .footer-brand { color: #fff; font-family: var(--display-font); font-size: 1.25rem; font-weight: 700; text-decoration: none; text-transform: uppercase; }
 
+/* Category pages */
+.category-page-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  margin: 0 0 1.5rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.category-page-heading .eyebrow { grid-column: 1 / -1; margin-bottom: .4rem; }
+.category-page-heading h1 { margin: 0; }
+.category-page-heading > p:last-child { max-width: 420px; margin: 0 0 .15rem; color: var(--muted); font-size: .82rem; text-align: right; }
+
 @media (max-width: 900px) {
   .nav-caption { display: none; }
   .nav-links { gap: 1.5rem; }
@@ -256,4 +269,6 @@ h2 { margin: 0; font-size: clamp(2rem, 3vw, 2.6rem); line-height: 1; text-transf
   .cart-item-name { min-width: calc(100% - 100px); }
   .cart-item-price { margin-left: auto; text-align: left; }
   .site-footer { align-items: flex-start; flex-direction: column; }
+  .category-page-heading { grid-template-columns: 1fr; }
+  .category-page-heading > p:last-child { margin-top: .6rem; text-align: left; }
 }

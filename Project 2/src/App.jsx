@@ -50,9 +50,9 @@ export default function App() {
         </Routes>
       </main>
       <footer className="site-footer">
-        <Link to="/" className="footer-brand">MyStore Athletics</Link>
-        <p>Everyday essentials, selected with care.</p>
-        <span>© {new Date().getFullYear()} MyStore Athletics</span>
+        <Link to="/" className="footer-brand">Accel Athletics</Link>
+        <p>Performance gear for training, recovery, and everyday movement.</p>
+        <span>© {new Date().getFullYear()} Accel Athletics</span>
       </footer>
     </HashRouter>
   )

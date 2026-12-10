@@ -26,7 +26,7 @@ export default function Card({ product, onAdd, onOpen }) {
         >
           <img src={product.image} alt={product.title} />
         </button>
-        <span className="product-badge">MY STORE SELECT</span>
+        <span className="product-badge">ACCEL SELECT</span>
       </div>
       <p className="product-brand">{product.brand}</p>
       <h2>
