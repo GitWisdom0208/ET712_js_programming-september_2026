@@ -5,10 +5,10 @@ import { accessories, shirts, shoes } from '../data/products.js'
 const imagePath = (image) => `${import.meta.env.BASE_URL}images/${image}.jpg`
 
 const slides = [
-  { image: imagePath('tee-training'), name: 'Pro Training Tee', category: 'Shirts', brand: 'Nike' },
-  { image: imagePath('sneaker'), name: 'Air Zoom Running Shoe', category: 'Shoes', brand: 'Nike' },
-  { image: imagePath('bag-athletic'), name: 'Brasilía Training Duffel', category: 'Accessories', brand: 'Nike' },
-  { image: imagePath('watch-athletic'), name: 'GPS Fitness Watch', category: 'Accessories', brand: 'Garmin' },
+  { product: shirts[1], category: 'Shirts' },
+  { product: shoes[0], category: 'Shoes' },
+  { product: accessories[3], category: 'Accessories' },
+  { product: accessories[8], category: 'Accessories' },
 ]
 
 const featuredProducts = [
@@ -55,10 +55,10 @@ export default function Home() {
               ‹
             </button>
             <figure>
-              <img src={slides[index].image} alt={slides[index].name} />
+              <img src={slides[index].product.image} alt={slides[index].product.title} />
               <figcaption>
                 <span>{slides[index].category}</span>
-                <strong>{slides[index].name}</strong>
+                <strong>{slides[index].product.title}</strong>
               </figcaption>
             </figure>
             <button

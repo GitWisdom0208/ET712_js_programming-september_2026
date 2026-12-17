@@ -26,3 +26,13 @@ The workflow at `.github/workflows/deploy-project2.yml` builds this app and publ
 In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. After pushing changes to `master`, the site will be available at:
 
 `https://gitwisdom0208.github.io/ET712_js_programming-september_2026/Project%202/`
+
+
+## Product image references
+
+The following corrected catalog images are stored locally in `public/images` rather than hotlinked. They depict the intended shoe models. Review permissions before using third-party product photography outside this classroom project.
+
+- `fresh-foam-1080.jpg`: [New Balance product listing](https://www.newbalance.co.il/he/Shoes_BTS/W1080V14-25.html).
+- `fuelcell-rebel-v4.jpg`: [Endource product listing](https://www.endource.com/product/new-balance-fuelcell-rebel-v4-trainers/Z63nybp_1gAB5csz).
+- `quest-4-gtx.jpg`: [Outdoors Inc product listing](https://www.outdoorsinc.com/products/mn-quest-4-gtx).
+- `adidas-recovery-slide.jpg`: [adidas slide listing](https://store.shopping.yahoo.co.jp/snkrs-aclo/ad-288022.html).

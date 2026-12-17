@@ -24,12 +24,12 @@ export const shoes = [
   product('h1', 'Pegasus Running Shoe', 'Nike', 88.00, 'sneaker', 'Responsive daily running shoe with breathable support.', 'Bright green running sneaker in profile.'),
   product('h2', 'Terrex Trail Boot', 'adidas', 128.00, 'boot', 'Grip-focused trail footwear for changing terrain.', 'Blue hiking and trail boot on a rocky surface.'),
   product('h3', 'Recovery Slide', 'Accel Athletics', 42.00, 'sandal', 'Post-workout slide with lightweight cushioned support.', 'White recovery slides.'),
-  product('h4', 'Fresh Foam X 1080', 'New Balance', 78.00, 'sneaker-2', 'Plush cushioning for daily runs and long training sessions.', 'Bright running shoe in side profile.'),
+  product('h4', 'Fresh Foam X 1080', 'New Balance', 78.00, 'fresh-foam-1080', 'Plush cushioning for daily runs and long training sessions.', 'Cream New Balance Fresh Foam X 1080 running shoe in side profile.'),
   product('h5', 'Moab 3 Mid GTX', 'Merrell', 138.00, 'merrell-boot', 'All-day support with dependable traction and protection.', 'Brown hiking boots on rocky terrain.'),
   product('h6', 'Suede Classic XXI', 'Puma', 36.00, 'puma-suede', 'A heritage suede sneaker with a cushioned everyday platform.', 'White and pink PUMA suede sneakers.'),
-  product('h7', 'FuelCell Rebel v4', 'New Balance', 96.00, 'sneaker-3', 'Fast, lightweight runner for tempo sessions and daily miles.', 'White and pink athletic running shoe.'),
-  product('h8', 'Quest 4 GTX Hiking Boot', 'Salomon', 148.00, 'salomon-boot', 'Technical weather-ready hiking footwear with confident traction.', 'Black trail hiking shoe outdoors.'),
-  product('h9', 'Classic Recovery Slide', 'adidas', 48.00, 'sandal-3', 'Secure, cushioned slide for recovery and warm-ups.', 'Blue adidas slide sandals outdoors.'),
+  product('h7', 'FuelCell Rebel v4', 'New Balance', 96.00, 'fuelcell-rebel-v4', 'Fast, lightweight runner for tempo sessions and daily miles.', 'Mint green and white New Balance FuelCell Rebel v4 running shoe.'),
+  product('h8', 'Quest 4 GTX Hiking Boot', 'Salomon', 148.00, 'quest-4-gtx', 'Technical weather-ready hiking footwear with confident traction.', 'Black Salomon Quest 4 GTX hiking boot in side profile.'),
+  product('h9', 'Classic Recovery Slide', 'adidas', 48.00, 'adidas-recovery-slide', 'Secure, cushioned slide for recovery and warm-ups.', 'Blue adidas recovery slides with white stripes.'),
 ]
 
 export const accessories = [
