@@ -12,6 +12,22 @@
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module">
+      if (import.meta.env) {
+        import('/src/main.jsx');
+      } else {
+        // GitHub Pages may serve the repository files instead of the Vite artifact.
+        // Use the checked-in build and the existing public images in that case.
+        document.documentElement.dataset.storeAssetBase = './public/';
+        const stylesheet = document.createElement('link');
+        stylesheet.rel = 'stylesheet';
+        stylesheet.href = './public/standalone/store.css';
+        document.head.appendChild(stylesheet);
+        const script = document.createElement('script');
+        script.type = 'module';
+        script.src = './public/standalone/store.js';
+        document.head.appendChild(script);
+      }
+    </script>
   </body>
 </html>

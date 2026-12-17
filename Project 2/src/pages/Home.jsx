@@ -1,8 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { accessories, shirts, shoes } from '../data/products.js'
-
-const imagePath = (image) => `${import.meta.env.BASE_URL}images/${image}.jpg`
+import { accessories, imagePath, shirts, shoes } from '../data/products.js'
 
 const slides = [
   { product: shirts[1], category: 'Shirts' },

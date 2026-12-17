@@ -1,9 +1,14 @@
+export const imagePath = (image) => {
+  const base = document.documentElement.dataset.storeAssetBase || import.meta.env.BASE_URL
+  return `${base}images/${image}.jpg`
+}
+
 const product = (id, title, brand, price, image, description, imageInfo) => ({
   id,
   title,
   price,
   brand,
-  image: `${import.meta.env.BASE_URL}images/${image}.jpg`,
+  image: imagePath(image),
   description,
   imageInfo,
 })

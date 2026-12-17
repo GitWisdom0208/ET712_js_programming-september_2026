@@ -28,6 +28,10 @@ In the repository settings, set **Pages → Build and deployment → Source** to
 `https://gitwisdom0208.github.io/ET712_js_programming-september_2026/Project%202/`
 
 
+### Static hosting fallback
+
+If Pages serves the repository source instead of the Actions artifact, `index.html` automatically loads the compiled app in `public/standalone` and the images in `public/images`. The normal Vite dev server and Actions build still use `src/main.jsx`. After editing the storefront, regenerate the fallback with `npm run build:standalone` and commit its two generated files with your source changes.
+
 ## Product image references
 
 The following corrected catalog images are stored locally in `public/images` rather than hotlinked. They depict the intended shoe models. Review permissions before using third-party product photography outside this classroom project.
